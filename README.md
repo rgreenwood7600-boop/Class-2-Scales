@@ -2,7 +2,7 @@
 
 A static tool for setting an RMSM Class 2 scales and arpeggios assessment. Woodwind, brass, percussion and piano are on `index.html`. Violin, viola, cello and double bass are on `strings.html`.
 
-Choose an instrument, fill in the candidate’s number, rank, name, date and band, and press **Generate Scales**. The page builds a set from Annex B and Chapter 4 of the Class 2 Syllabus of Requirements (Jul 24). **Download PDF** saves that set on the Annex C form for the instrument group, as A4, in the browser. There is no server.
+Choose an instrument, fill in the candidate’s number, rank, name, date and band, and press **Generate Scales**. The page builds a set from Annex B and Chapter 4 of the Class 2 Syllabus of Requirements (Jul 24). **Download PDF** saves that set on the Annex C form for the instrument group, as A4, in the browser. Each scale has a choice of 1, 1/2 or 0, and a total adds the chosen marks. There is no server.
 
 The live address, once GitHub Pages is on for this repository, is [https://rgreenwood7600-boop.github.io/Class-2-Scales/](https://rgreenwood7600-boop.github.io/Class-2-Scales/).
 
@@ -79,7 +79,7 @@ Keep those files in the same folder. The PDF does not need an internet connectio
 
 These follow the syllabus where it is clear, and are flagged where it is not.
 
-- The blank Annex C form has Discipline, Note, Octaves and Comments. The PDF keeps those and adds a Mark box, because the assessment needs somewhere to record a mark. Table 1 from Chapter 3 is printed with the form. It is not on the Annex C page itself.
+- Each scale row is marked 1, 1/2 or 0. Nothing is selected when the PDF opens. The total is an editable form field. Chrome and Acrobat add the marks. macOS Preview does not run PDF JavaScript, so the total can be typed. The denominator is the number of scale rows. Every current template has 25, so the total is out of 25. Table 1 is not printed on the form.
 - Piano asks for two diminished 7ths and also says one must come from each group. Two items cannot cover three groups, and Annex C has two rows, so the page picks two from different groups.
 - Chapter 4 prints one cell for double-stopped harmonic and melodic minor octaves. Both rows on the violin, viola and cello form use that cell, so they share a starting note. The “do not reuse a harmonic starting note” rule still applies to the single-note scales.
 - Bassoon arpeggios are printed as a crotchet at 58–64. The other woodwind print a dotted crotchet at the same quaver-triplet speed. The page follows the bassoon printing.
