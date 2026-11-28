@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Build an RMSM Class 2 scales and arpeggios list for woodwind, brass, percussion and piano, with the candidate’s number, rank, name, band and date.">
+<meta name="theme-color" content="#002147">
+<meta name="color-scheme" content="light">
+<title>RMSM Class 2 Scales and Arpeggios</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23002147'/%3E%3Crect x='6' y='23' width='20' height='3' fill='%23c4a35a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css?v=1">
+</head>
+<body data-page="band">
+
+<a class="skip-link" href="#scales">Skip to the scales</a>
+
+<div class="sheet">
+
+<header class="sheet-header">
+<p class="eyebrow">The Royal Military School of Music</p>
+<h1>Class 2 Scales and Arpeggios</h1>
+<p class="subtitle">Woodwind · Brass · Percussion · Piano</p>
+<p class="page-link"><a href="strings.html">Strings</a></p>
+</header>
+
+<div class="toolbar">
+<div class="controls-row">
+<div class="field">
+<label for="instrument">Instrument</label>
+<select id="instrument"></select>
+</div>
+<div class="actions">
+<button type="button" id="generateButton">Generate Scales</button>
+<button type="button" id="downloadButton" class="secondary">Download PDF</button>
+</div>
+</div>
+<p class="download-note">Download PDF saves the Annex C assessment form for this instrument group, filled with the candidate details and this set. It is A4, built in the browser. Each line has a mark box. Table 1, the scales marking criteria, is on the following page.</p>
+</div>
+
+<main id="main">
+
+<section class="details" aria-labelledby="detailsHeading">
+<h2 id="detailsHeading">Candidate details</h2>
+<div class="details-grid">
+<div class="field">
+<label for="candidateNumber">Number</label>
+<input id="candidateNumber" name="number" type="text" autocomplete="off" spellcheck="false">
+</div>
+<div class="field">
+<label for="candidateRank">Rank</label>
+<input id="candidateRank" name="rank" type="text" autocomplete="off" spellcheck="false">
+</div>
+<div class="field">
+<label for="candidateName">Name</label>
+<input id="candidateName" name="name" type="text" autocomplete="name">
+</div>
+<div class="field">
+<label for="candidateDate">Date</label>
+<input id="candidateDate" name="date" type="date">
+</div>
+<div class="field field-band">
+<label for="candidateBand">Band</label>
+<input id="candidateBand" name="band" type="text" autocomplete="organization">
+</div>
+</div>
+</section>
+
+<p class="tempo-note">Scales are in crotchet beats (♩ = BPM). Where the syllabus prints a dotted crotchet for quaver-triplet arpeggios, that mark is shown as ♩. Dominant 7ths resolve to the tonic, except for piano. The Bandmaster does not reveal the set until asking for each scale.</p>
+
+<section class="block" id="scales" aria-labelledby="scalesHeading">
+<h2 id="scalesHeading">Scales</h2>
+<p id="resultInstrument" class="result-instrument" hidden></p>
+<p id="transpositionNote" class="transposition" hidden></p>
+<div class="table-scroll" tabindex="0" aria-labelledby="scalesHeading">
+<table class="scale-table" id="scaleTable">
+<caption class="visually-hidden">Generated scales, each with its range, tempo and articulation.</caption>
+<colgroup>
+<col class="col-note">
+<col class="col-octaves">
+<col class="col-tempo">
+<col class="col-articulation">
+</colgroup>
+<thead>
+<tr>
+<th scope="col">Note</th>
+<th scope="col">Octaves</th>
+<th scope="col">Tempo</th>
+<th scope="col">Articulation</th>
+</tr>
+</thead>
+<tbody id="assessmentBody">
+<tr>
+<td class="empty" colspan="4">Choose an instrument, then press Generate Scales.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div id="footnotes"></div>
+<div id="extras"></div>
+</section>
+
+<section class="requirements" aria-labelledby="requirementsHeading">
+<details open>
+<summary>
+<h2 id="requirementsHeading">Selection and performance</h2>
+</summary>
+<ol type="a">
+<li>Major scales, harmonic minor scales, melodic minor scales, major arpeggios, minor arpeggios and dominant 7ths: at least one from each of groups A, B and C. The assessment form also asks for one further major, harmonic minor, melodic minor and dominant 7th from any group on woodwind, brass, percussion and double bass.</li>
+<li>A starting note used for a harmonic minor scale is not used again for a melodic minor scale.</li>
+<li>A starting note used for a major arpeggio is not used again for a minor arpeggio or a dominant 7th. Enharmonic names (F♯ and G♭, for example) count as the same note.</li>
+<li>The chromatic starting note is the candidate’s choice, except on piano, where the chromatic patterns are the minor-3rd scales in Chapter 4.</li>
+<li>Diminished 7ths and whole-tone scales are chosen by the examiner from the notes Chapter 4 prints for that instrument. Piano asks for two diminished 7ths, from two different groups.</li>
+<li>Play at the metronome mark in Chapter 4. On woodwind and brass the articulation is a mixture of slurred, legato-tongued and staccato. Major and minor arpeggios are quaver triplets. Aim to play a scale in one breath.</li>
+<li>Only keys printed for that clef or instrument can come up. The range is the figure in that column: 1, 2, 3 or 4 octaves, or to the 12th.</li>
+</ol>
+</details>
+</section>
+
+</main>
+
+<footer class="sheet-footer">
+<p>RMSM Class 2 Scales and Arpeggios<br>Syllabus of Requirements, Jul 24 · Version 1</p>
+</footer>
+
+</div>
+
+<p id="status" class="visually-hidden no-print" role="status"></p>
+
+<noscript>
+<p class="noscript">JavaScript is turned off, so a scale list cannot be built. Turn JavaScript on, then reload this page.</p>
+</noscript>
+
+<script src="syllabus.js?v=1"></script>
+<script src="generate.js?v=1"></script>
+<script src="download-pdf.js?v=1"></script>
+<script src="app.js?v=1"></script>
+</body>
+</html>
